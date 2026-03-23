@@ -39,9 +39,9 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto flex justify-between items-center">
         <div className="flex items-center gap-2">
           <div className="w-8 h-8 bg-cyan-accent rounded-sm flex items-center justify-center">
-            <span className="text-charcoal font-bold text-lg">YZ</span>
+            <span className="text-charcoal font-bold text-lg">JZ</span>
           </div>
-          <span className="font-mono font-medium tracking-tighter text-white uppercase">Yordanos Zegeye</span>
+          <span className="font-mono font-medium tracking-tighter text-white uppercase">Jordan Muluye</span>
         </div>
         
         <div className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-400">
@@ -110,7 +110,7 @@ const Hero = () => {
             transition={{ duration: 1, delay: 0.5 }}
             className="max-w-2xl mx-auto text-slate-400 text-lg md:text-xl leading-relaxed"
           >
-            I'm Yordanos Zegeye, bridging the gap between robust software engineering and cutting-edge AI implementation. 
+            I'm Jordan Muluye, bridging the gap between robust software engineering and cutting-edge AI implementation. 
             Senior Developer & AI Consultant for high-growth tech firms.
           </motion.p>
         </div>
@@ -439,7 +439,7 @@ const Contact = () => {
               </div>
               <div>
                 <p className="text-xs text-slate-500 uppercase tracking-widest">Email Me</p>
-                <p className="text-white font-medium">hello@yordanoszegeye.dev</p>
+                <p className="text-white font-medium">hello@jordanmul.dev</p>
               </div>
             </div>
             
@@ -511,9 +511,9 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
         <div className="flex items-center gap-2">
           <div className="w-6 h-6 bg-slate-800 rounded-sm flex items-center justify-center">
-            <span className="text-white font-bold text-xs">YZ</span>
+            <span className="text-white font-bold text-xs">JM</span>
           </div>
-          <span className="font-mono text-sm font-medium tracking-tighter text-slate-500 uppercase">© 2026 YORDANOS ZEGEYE</span>
+          <span className="font-mono text-sm font-medium tracking-tighter text-slate-500 uppercase">© 2026 JORDAN MULUYE</span>
         </div>
         
         <div className="flex items-center gap-6">
